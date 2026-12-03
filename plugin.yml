@@ -1,0 +1,9 @@
+name: RaflexDemoPlugin
+version: 1.0.0
+main: me.raflex.demo.Main
+api-version: '1.20'
+commands:
+  raflexinfo:
+    description: Show Raflex plugin info
+    usage: /<command>
+    
